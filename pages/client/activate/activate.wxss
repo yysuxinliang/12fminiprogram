@@ -327,9 +327,7 @@ page {
   display: flex;
   align-items: center;
   margin-bottom: 20rpx;
-}
-
-.verify-icon {
+}.verify-icon {
   width: 48rpx;
   height: 48rpx;
   background: #FFFFFF;
@@ -369,9 +367,7 @@ page {
 .info-label {
   color: rgba(255, 255, 255, 0.9);
   margin-right: 12rpx;
-}
-
-.info-value {
+}.info-value {
   color: #FFFFFF;
   font-weight: 600;
 }
